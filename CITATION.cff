@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Makeweight, please cite it as below."
+title: "Makeweight: favored and heirloom words"
+type: dataset
+authors:
+  - family-names: Fellows
+    given-names: Mark
+version: "1.0"
+date-released: "2026-12-16"
+url: "https://github.com/mfellows1/makeweight"
+license: CC-BY-4.0
+abstract: "A dated, measured list of the words that AI writing tools over-use and the everyday words they drop, with a tested editing prompt."
+keywords:
+  - large language models
+  - vocabulary
+  - writing
+  - editing

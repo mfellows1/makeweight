@@ -1,0 +1,3675 @@
+{
+  "about": {
+    "name": "Makeweight favored and heirloom words",
+    "version": "1.0",
+    "date": "2026-12-16",
+    "language": "American and general internet English, 1990 to 2022",
+    "measured_with": "Rewrite this in your own words. Return only the revised text.",
+    "models_current": [
+      "claude-sonnet-5-5",
+      "gemini-4-hydrogen",
+      "gpt-6.2-sol"
+    ],
+    "models_older": [
+      "gpt-4.1"
+    ],
+    "heirloom_floor_per_million": 50,
+    "license": "CC BY 4.0",
+    "url": "https://github.com/mfellows1/makeweight"
+  },
+  "words": [
+    {
+      "word": "reshape",
+      "type": "favored",
+      "forms": [
+        "reshape",
+        "reshaped",
+        "reshapes",
+        "reshaping"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 0.7,
+      "intensity": 33.3,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "intricate",
+      "type": "favored",
+      "forms": [
+        "intricate"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 3.5,
+      "intensity": 29.6,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "complex",
+          "basis": "reviewer",
+          "times_seen": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "genuinely",
+      "type": "favored",
+      "forms": [
+        "genuinely"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 12.6,
+      "intensity": 22.5,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "really",
+          "basis": "observed",
+          "times_seen": 6
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "coworker",
+      "type": "favored",
+      "forms": [
+        "coworker",
+        "coworkers"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 1.9,
+      "intensity": 15.9,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "hesitate",
+      "type": "favored",
+      "forms": [
+        "hesitate",
+        "hesitated",
+        "hesitates",
+        "hesitating"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 6.2,
+      "intensity": 14.5,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "alongside",
+      "type": "favored",
+      "forms": [
+        "alongside"
+      ],
+      "part_of_speech": "preposition; adverb",
+      "per_million": 28.2,
+      "intensity": 14.4,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "with",
+          "basis": "observed",
+          "times_seen": 15
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "straightforward",
+      "type": "favored",
+      "forms": [
+        "straightforward"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 6.8,
+      "intensity": 12.6,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "simple",
+          "basis": "observed",
+          "times_seen": 12
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "afterward",
+      "type": "favored",
+      "forms": [
+        "afterward"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 6.8,
+      "intensity": 12.3,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "roughly",
+      "type": "favored",
+      "forms": [
+        "roughly"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 22.9,
+      "intensity": 10.0,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "about",
+          "basis": "observed",
+          "times_seen": 46
+        },
+        {
+          "word": "around",
+          "basis": "observed",
+          "times_seen": 9
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "surpass",
+      "type": "favored",
+      "forms": [
+        "surpass",
+        "surpassed",
+        "surpasses",
+        "surpassing"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 2.3,
+      "intensity": 8.9,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "meanwhile",
+      "type": "favored",
+      "forms": [
+        "meanwhile"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 30.2,
+      "intensity": 8.7,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "safeguard",
+      "type": "favored",
+      "forms": [
+        "safeguard",
+        "safeguarded",
+        "safeguarding",
+        "safeguards"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 3.5,
+      "intensity": 7.2,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "protect",
+          "basis": "observed",
+          "times_seen": 14
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "widen",
+      "type": "favored",
+      "forms": [
+        "widen",
+        "widened",
+        "widening",
+        "widens"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 1.8,
+      "intensity": 7.2,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "drift",
+      "type": "favored",
+      "forms": [
+        "drift",
+        "drifted",
+        "drifting",
+        "drifts"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 6.6,
+      "intensity": 6.7,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "likewise",
+      "type": "favored",
+      "forms": [
+        "likewise"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 11.0,
+      "intensity": 6.7,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "sharply",
+      "type": "favored",
+      "forms": [
+        "sharply"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 7.8,
+      "intensity": 6.7,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "skip",
+      "type": "favored",
+      "forms": [
+        "skip",
+        "skipped",
+        "skipping",
+        "skips"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 16.2,
+      "intensity": 6.6,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "disregard",
+      "type": "favored",
+      "forms": [
+        "disregard",
+        "disregarded",
+        "disregarding",
+        "disregards"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 4.6,
+      "intensity": 6.1,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "rely",
+      "type": "favored",
+      "forms": [
+        "rely",
+        "relied",
+        "relies",
+        "relying"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 19.5,
+      "intensity": 6.0,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "steer",
+      "type": "favored",
+      "forms": [
+        "steer",
+        "steered",
+        "steering",
+        "steers"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 5.2,
+      "intensity": 5.8,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "behave",
+      "type": "favored",
+      "forms": [
+        "behave",
+        "behaved",
+        "behaves",
+        "behaving"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 10.0,
+      "intensity": 5.5,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "comparable",
+      "type": "favored",
+      "forms": [
+        "comparable"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 12.0,
+      "intensity": 5.4,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "similar",
+          "basis": "observed",
+          "times_seen": 21
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "broadly",
+      "type": "favored",
+      "forms": [
+        "broadly"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 6.6,
+      "intensity": 5.2,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "drawing",
+      "type": "favored",
+      "forms": [
+        "drawing",
+        "drawings"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 38.0,
+      "intensity": 4.8,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "gathering",
+      "type": "favored",
+      "forms": [
+        "gathering",
+        "gatherings"
+      ],
+      "part_of_speech": "noun; verb",
+      "per_million": 17.8,
+      "intensity": 4.8,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "linger",
+      "type": "favored",
+      "forms": [
+        "linger",
+        "lingered",
+        "lingering",
+        "lingers"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 2.0,
+      "intensity": 4.7,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "prompt",
+      "type": "favored",
+      "forms": [
+        "prompt",
+        "prompted",
+        "prompting",
+        "prompts"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 7.2,
+      "intensity": 4.7,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "lead",
+          "basis": "observed",
+          "times_seen": 7
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "shift",
+      "type": "favored",
+      "forms": [
+        "shift",
+        "shifted",
+        "shifting",
+        "shifts"
+      ],
+      "part_of_speech": "verb; noun",
+      "per_million": 37.2,
+      "intensity": 4.6,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "change",
+          "basis": "observed",
+          "times_seen": 23
+        },
+        {
+          "word": "move",
+          "basis": "observed",
+          "times_seen": 7
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "gradually",
+      "type": "favored",
+      "forms": [
+        "gradually"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 16.2,
+      "intensity": 4.3,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "disrupt",
+      "type": "favored",
+      "forms": [
+        "disrupt",
+        "disrupted",
+        "disrupting",
+        "disrupts"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 3.9,
+      "intensity": 4.2,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "practical",
+      "type": "favored",
+      "forms": [
+        "practical"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 30.2,
+      "intensity": 4.1,
+      "band": "strong",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "overlook",
+      "type": "favored",
+      "forms": [
+        "overlook",
+        "overlooked",
+        "overlooking",
+        "overlooks"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 3.4,
+      "intensity": 4.1,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "broad",
+      "type": "favored",
+      "forms": [
+        "broad",
+        "broader",
+        "broadest"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 33.9,
+      "intensity": 3.9,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "general",
+          "basis": "observed",
+          "times_seen": 12
+        },
+        {
+          "word": "wide",
+          "basis": "observed",
+          "times_seen": 9
+        },
+        {
+          "word": "large",
+          "basis": "observed",
+          "times_seen": 7
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "routine",
+      "type": "favored",
+      "forms": [
+        "routine",
+        "routines"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 23.4,
+      "intensity": 3.9,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "resist",
+      "type": "favored",
+      "forms": [
+        "resist",
+        "resisted",
+        "resisting",
+        "resists"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 15.8,
+      "intensity": 3.8,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "lively",
+      "type": "favored",
+      "forms": [
+        "lively",
+        "livelier",
+        "liveliest"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 7.2,
+      "intensity": 3.7,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "plenty",
+      "type": "favored",
+      "forms": [
+        "plenty"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 52.5,
+      "intensity": 3.7,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "lot",
+          "basis": "observed",
+          "times_seen": 6
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "settle",
+      "type": "favored",
+      "forms": [
+        "settle",
+        "settled",
+        "settles",
+        "settling"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 23.4,
+      "intensity": 3.6,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "slip",
+      "type": "favored",
+      "forms": [
+        "slip",
+        "slipped",
+        "slipping",
+        "slips"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 19.1,
+      "intensity": 3.6,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "fall",
+          "basis": "observed",
+          "times_seen": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "whenever",
+      "type": "favored",
+      "forms": [
+        "whenever"
+      ],
+      "part_of_speech": "conjunction",
+      "per_million": 42.7,
+      "intensity": 3.5,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "when",
+          "basis": "observed",
+          "times_seen": 15
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "beneath",
+      "type": "favored",
+      "forms": [
+        "beneath"
+      ],
+      "part_of_speech": "preposition",
+      "per_million": 17.4,
+      "intensity": 3.4,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "under",
+          "basis": "observed",
+          "times_seen": 14
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "nobody",
+      "type": "favored",
+      "forms": [
+        "nobody"
+      ],
+      "part_of_speech": "pronoun",
+      "per_million": 89.1,
+      "intensity": 3.4,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "quiet",
+      "type": "favored",
+      "forms": [
+        "quiet",
+        "quieter",
+        "quietest"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 44.7,
+      "intensity": 3.4,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "brush",
+      "type": "favored",
+      "forms": [
+        "brush",
+        "brushed",
+        "brushes",
+        "brushing"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 17.0,
+      "intensity": 3.3,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "worsen",
+      "type": "favored",
+      "forms": [
+        "worsen",
+        "worsened",
+        "worsening",
+        "worsens"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 1.1,
+      "intensity": 3.2,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "dispute",
+      "type": "favored",
+      "forms": [
+        "dispute",
+        "disputes"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 18.6,
+      "intensity": 2.8,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "seize",
+      "type": "favored",
+      "forms": [
+        "seize",
+        "seized",
+        "seizes",
+        "seizing"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 6.3,
+      "intensity": 2.8,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "take",
+          "basis": "observed",
+          "times_seen": 8
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "toward",
+      "type": "favored",
+      "forms": [
+        "toward"
+      ],
+      "part_of_speech": "preposition",
+      "per_million": 52.5,
+      "intensity": 2.8,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "to",
+          "basis": "observed",
+          "times_seen": 25
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "warn",
+      "type": "favored",
+      "forms": [
+        "warn",
+        "warned",
+        "warns"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 10.5,
+      "intensity": 2.8,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "tell",
+          "basis": "observed",
+          "times_seen": 8
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "urge",
+      "type": "favored",
+      "forms": [
+        "urge",
+        "urged",
+        "urges",
+        "urging"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 12.9,
+      "intensity": 2.6,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "ahead",
+      "type": "favored",
+      "forms": [
+        "ahead"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 102.0,
+      "intensity": 2.5,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "tie",
+      "type": "favored",
+      "forms": [
+        "tie",
+        "tied",
+        "ties",
+        "tying"
+      ],
+      "part_of_speech": "noun; verb",
+      "per_million": 32.4,
+      "intensity": 2.5,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "across",
+      "type": "favored",
+      "forms": [
+        "across"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 178.0,
+      "intensity": 2.4,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "pledge",
+      "type": "favored",
+      "forms": [
+        "pledge",
+        "pledged",
+        "pledges",
+        "pledging"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 10.0,
+      "intensity": 2.3,
+      "band": "moderate",
+      "scope": "common",
+      "alternatives": [
+        {
+          "word": "promise",
+          "basis": "observed",
+          "times_seen": 14
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "famously",
+      "type": "favored",
+      "forms": [
+        "famously"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 3.1,
+      "intensity": 35.4,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "prioritize",
+      "type": "favored",
+      "forms": [
+        "prioritize",
+        "prioritized",
+        "prioritizes",
+        "prioritizing"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 2.0,
+      "intensity": 29.7,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "immense",
+      "type": "favored",
+      "forms": [
+        "immense"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 7.6,
+      "intensity": 25.5,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "conversely",
+      "type": "favored",
+      "forms": [
+        "conversely"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 3.4,
+      "intensity": 21.9,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "vibrant",
+      "type": "favored",
+      "forms": [
+        "vibrant"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 4.7,
+      "intensity": 21.4,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "hurdle",
+      "type": "favored",
+      "forms": [
+        "hurdle",
+        "hurdles"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 2.6,
+      "intensity": 19.7,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "strictly",
+      "type": "favored",
+      "forms": [
+        "strictly"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 14.5,
+      "intensity": 17.9,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "triumph",
+      "type": "favored",
+      "forms": [
+        "triumph",
+        "triumphs"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 9.1,
+      "intensity": 16.2,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "navigate",
+      "type": "favored",
+      "forms": [
+        "navigate",
+        "navigated",
+        "navigates",
+        "navigating"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 4.8,
+      "intensity": 15.0,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "foundational",
+      "type": "favored",
+      "forms": [
+        "foundational"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 1.1,
+      "intensity": 14.7,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "relocate",
+      "type": "favored",
+      "forms": [
+        "relocate",
+        "relocated",
+        "relocates",
+        "relocating"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 2.8,
+      "intensity": 12.2,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "move",
+          "basis": "observed",
+          "times_seen": 21
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "spark",
+      "type": "favored",
+      "forms": [
+        "spark",
+        "sparked",
+        "sparking",
+        "sparks"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 9.8,
+      "intensity": 10.3,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "align",
+      "type": "favored",
+      "forms": [
+        "align",
+        "aligned",
+        "aligning",
+        "aligns"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 4.3,
+      "intensity": 10.0,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "endless",
+      "type": "favored",
+      "forms": [
+        "endless"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 15.1,
+      "intensity": 10.0,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "additionally",
+      "type": "favored",
+      "forms": [
+        "additionally"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 15.8,
+      "intensity": 9.7,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "escalate",
+      "type": "favored",
+      "forms": [
+        "escalate",
+        "escalated",
+        "escalates",
+        "escalating"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 2.2,
+      "intensity": 9.3,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "backing",
+      "type": "favored",
+      "forms": [
+        "backing"
+      ],
+      "part_of_speech": "noun; verb",
+      "per_million": 17.0,
+      "intensity": 8.8,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "support",
+          "basis": "observed",
+          "times_seen": 8
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "utilize",
+      "type": "favored",
+      "forms": [
+        "utilize",
+        "utilized",
+        "utilizes",
+        "utilizing"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 5.6,
+      "intensity": 8.5,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "use",
+          "basis": "reviewer",
+          "times_seen": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "stance",
+      "type": "favored",
+      "forms": [
+        "stance",
+        "stances"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 11.2,
+      "intensity": 7.4,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "position",
+          "basis": "reviewer",
+          "times_seen": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "intentionally",
+      "type": "favored",
+      "forms": [
+        "intentionally"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 6.6,
+      "intensity": 7.3,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "solely",
+      "type": "favored",
+      "forms": [
+        "solely"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 15.8,
+      "intensity": 7.2,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "collaborate",
+      "type": "favored",
+      "forms": [
+        "collaborate",
+        "collaborated",
+        "collaborates",
+        "collaborating"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 3.2,
+      "intensity": 7.1,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "work",
+          "basis": "observed",
+          "times_seen": 16
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "vital",
+      "type": "favored",
+      "forms": [
+        "vital"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 24.0,
+      "intensity": 7.1,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "important",
+          "basis": "observed",
+          "times_seen": 7
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "echo",
+      "type": "favored",
+      "forms": [
+        "echo",
+        "echoed",
+        "echoes",
+        "echoing"
+      ],
+      "part_of_speech": "verb; noun",
+      "per_million": 11.0,
+      "intensity": 7.0,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "finalize",
+      "type": "favored",
+      "forms": [
+        "finalize",
+        "finalized",
+        "finalizing"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 0.8,
+      "intensity": 6.8,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "ultimately",
+      "type": "favored",
+      "forms": [
+        "ultimately"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 37.2,
+      "intensity": 6.8,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "naturally",
+      "type": "favored",
+      "forms": [
+        "naturally"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 30.2,
+      "intensity": 6.5,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "globally",
+      "type": "favored",
+      "forms": [
+        "globally"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 6.6,
+      "intensity": 6.4,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "hinder",
+      "type": "favored",
+      "forms": [
+        "hinder",
+        "hindered",
+        "hindering",
+        "hinders"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 2.4,
+      "intensity": 6.4,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "occasionally",
+      "type": "favored",
+      "forms": [
+        "occasionally"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 24.5,
+      "intensity": 6.0,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "sometimes",
+          "basis": "observed",
+          "times_seen": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "sadly",
+      "type": "favored",
+      "forms": [
+        "sadly"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 15.1,
+      "intensity": 6.0,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "endure",
+      "type": "favored",
+      "forms": [
+        "endure",
+        "endured",
+        "endures",
+        "enduring"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 6.6,
+      "intensity": 5.9,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "affection",
+      "type": "favored",
+      "forms": [
+        "affection",
+        "affections"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 8.3,
+      "intensity": 5.8,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "depart",
+      "type": "favored",
+      "forms": [
+        "depart",
+        "departed",
+        "departing",
+        "departs"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 4.7,
+      "intensity": 5.8,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "leave",
+          "basis": "observed",
+          "times_seen": 7
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "boast",
+      "type": "favored",
+      "forms": [
+        "boast",
+        "boasted",
+        "boasting",
+        "boasts"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 3.2,
+      "intensity": 5.6,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "notably",
+      "type": "favored",
+      "forms": [
+        "notably"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 10.2,
+      "intensity": 5.6,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "hub",
+      "type": "favored",
+      "forms": [
+        "hub",
+        "hubs"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 12.0,
+      "intensity": 5.3,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "center",
+          "basis": "observed",
+          "times_seen": 6
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "frequently",
+      "type": "favored",
+      "forms": [
+        "frequently"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 36.3,
+      "intensity": 5.2,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "often",
+          "basis": "observed",
+          "times_seen": 13
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "advocate",
+      "type": "favored",
+      "forms": [
+        "advocate",
+        "advocated",
+        "advocates",
+        "advocating"
+      ],
+      "part_of_speech": "verb; noun",
+      "per_million": 16.2,
+      "intensity": 5.1,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "support",
+          "basis": "reviewer",
+          "times_seen": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "thrill",
+      "type": "favored",
+      "forms": [
+        "thrill",
+        "thrilled",
+        "thrilling",
+        "thrills"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 5.2,
+      "intensity": 5.0,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "everyday",
+      "type": "favored",
+      "forms": [
+        "everyday"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 29.5,
+      "intensity": 4.9,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "gaze",
+      "type": "favored",
+      "forms": [
+        "gaze",
+        "gazed",
+        "gazes",
+        "gazing"
+      ],
+      "part_of_speech": "verb; noun",
+      "per_million": 5.0,
+      "intensity": 4.9,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "fantastic",
+      "type": "favored",
+      "forms": [
+        "fantastic"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 51.3,
+      "intensity": 4.8,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "great",
+          "basis": "observed",
+          "times_seen": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "honestly",
+      "type": "favored",
+      "forms": [
+        "honestly"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 49.0,
+      "intensity": 4.8,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "really",
+          "basis": "observed",
+          "times_seen": 7
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "similarly",
+      "type": "favored",
+      "forms": [
+        "similarly"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 20.0,
+      "intensity": 4.8,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "consistently",
+      "type": "favored",
+      "forms": [
+        "consistently"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 17.4,
+      "intensity": 4.6,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "uncover",
+      "type": "favored",
+      "forms": [
+        "uncover",
+        "uncovered",
+        "uncovering",
+        "uncovers"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 3.0,
+      "intensity": 4.6,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "find",
+          "basis": "reviewer",
+          "times_seen": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "truly",
+      "type": "favored",
+      "forms": [
+        "truly"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 74.1,
+      "intensity": 4.5,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "really",
+          "basis": "observed",
+          "times_seen": 20
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "harsh",
+      "type": "favored",
+      "forms": [
+        "harsh",
+        "harsher",
+        "harshest"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 13.8,
+      "intensity": 4.4,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "genuine",
+      "type": "favored",
+      "forms": [
+        "genuine"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 23.4,
+      "intensity": 4.3,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "real",
+          "basis": "observed",
+          "times_seen": 10
+        },
+        {
+          "word": "true",
+          "basis": "observed",
+          "times_seen": 6
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "unexpected",
+      "type": "favored",
+      "forms": [
+        "unexpected"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 17.0,
+      "intensity": 4.3,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "embrace",
+      "type": "favored",
+      "forms": [
+        "embrace",
+        "embraced",
+        "embraces",
+        "embracing"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 14.5,
+      "intensity": 4.2,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "renowned",
+      "type": "favored",
+      "forms": [
+        "renowned"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 9.1,
+      "intensity": 4.2,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "famous",
+          "basis": "observed",
+          "times_seen": 9
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "secure",
+      "type": "favored",
+      "forms": [
+        "secure",
+        "secured",
+        "secures",
+        "securing"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 43.7,
+      "intensity": 4.2,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "find",
+          "basis": "observed",
+          "times_seen": 6
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "consist",
+      "type": "favored",
+      "forms": [
+        "consist",
+        "consisted",
+        "consisting",
+        "consists"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 8.7,
+      "intensity": 4.1,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "widespread",
+      "type": "favored",
+      "forms": [
+        "widespread"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 15.5,
+      "intensity": 4.0,
+      "band": "strong",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "diverse",
+      "type": "favored",
+      "forms": [
+        "diverse"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 17.4,
+      "intensity": 4.8,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "instance",
+      "type": "favored",
+      "forms": [
+        "instance",
+        "instances"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 38.9,
+      "intensity": 3.8,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "example",
+          "basis": "observed",
+          "times_seen": 50
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "intense",
+      "type": "favored",
+      "forms": [
+        "intense"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 24.5,
+      "intensity": 3.8,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "thrive",
+      "type": "favored",
+      "forms": [
+        "thrive",
+        "thrived",
+        "thrives",
+        "thriving"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 5.4,
+      "intensity": 3.8,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "boost",
+      "type": "favored",
+      "forms": [
+        "boost",
+        "boosted",
+        "boosting",
+        "boosts"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 25.7,
+      "intensity": 3.7,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "increase",
+          "basis": "reviewer",
+          "times_seen": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "achievement",
+      "type": "favored",
+      "forms": [
+        "achievement",
+        "achievements"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 22.9,
+      "intensity": 3.6,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "aim",
+      "type": "favored",
+      "forms": [
+        "aim",
+        "aimed",
+        "aiming",
+        "aims"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 32.4,
+      "intensity": 3.6,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "hope",
+          "basis": "observed",
+          "times_seen": 11
+        },
+        {
+          "word": "try",
+          "basis": "observed",
+          "times_seen": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "emphasize",
+      "type": "favored",
+      "forms": [
+        "emphasize",
+        "emphasized",
+        "emphasizes",
+        "emphasizing"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 4.9,
+      "intensity": 3.6,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "originate",
+      "type": "favored",
+      "forms": [
+        "originate",
+        "originated",
+        "originates",
+        "originating"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 2.3,
+      "intensity": 3.6,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "shield",
+      "type": "favored",
+      "forms": [
+        "shield",
+        "shielded",
+        "shielding",
+        "shields"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 20.0,
+      "intensity": 3.6,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "protect",
+          "basis": "observed",
+          "times_seen": 7
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "stun",
+      "type": "favored",
+      "forms": [
+        "stun",
+        "stunned",
+        "stunning",
+        "stuns"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 2.3,
+      "intensity": 3.6,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "dedicate",
+      "type": "favored",
+      "forms": [
+        "dedicate",
+        "dedicated",
+        "dedicates",
+        "dedicating"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 3.2,
+      "intensity": 3.4,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "heading",
+      "type": "favored",
+      "forms": [
+        "heading"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 30.2,
+      "intensity": 3.4,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "go",
+          "basis": "observed",
+          "times_seen": 11
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "meaningful",
+      "type": "favored",
+      "forms": [
+        "meaningful"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 13.8,
+      "intensity": 3.4,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "important",
+          "basis": "reviewer",
+          "times_seen": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "transform",
+      "type": "favored",
+      "forms": [
+        "transform",
+        "transformed",
+        "transforming",
+        "transforms"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 11.0,
+      "intensity": 3.4,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "change",
+          "basis": "observed",
+          "times_seen": 6
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "highlight",
+      "type": "favored",
+      "forms": [
+        "highlight",
+        "highlighted",
+        "highlighting",
+        "highlights"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 16.2,
+      "intensity": 3.3,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "objective",
+      "type": "favored",
+      "forms": [
+        "objective",
+        "objectives"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 22.9,
+      "intensity": 3.3,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "goal",
+          "basis": "observed",
+          "times_seen": 9
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "clarify",
+      "type": "favored",
+      "forms": [
+        "clarify",
+        "clarified",
+        "clarifies",
+        "clarifying"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 7.1,
+      "intensity": 3.2,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "explain",
+          "basis": "observed",
+          "times_seen": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "grasp",
+      "type": "favored",
+      "forms": [
+        "grasp",
+        "grasped",
+        "grasping",
+        "grasps"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 9.3,
+      "intensity": 3.2,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "understand",
+          "basis": "observed",
+          "times_seen": 11
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "reply",
+      "type": "favored",
+      "forms": [
+        "reply",
+        "replied",
+        "replies",
+        "replying"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 31.6,
+      "intensity": 3.2,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "say",
+          "basis": "observed",
+          "times_seen": 25
+        },
+        {
+          "word": "answer",
+          "basis": "observed",
+          "times_seen": 7
+        },
+        {
+          "word": "response",
+          "basis": "observed",
+          "times_seen": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "uncertain",
+      "type": "favored",
+      "forms": [
+        "uncertain"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 9.8,
+      "intensity": 3.2,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "eager",
+      "type": "favored",
+      "forms": [
+        "eager"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 10.7,
+      "intensity": 3.1,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "outline",
+      "type": "favored",
+      "forms": [
+        "outline",
+        "outlined",
+        "outlines",
+        "outlining"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 8.3,
+      "intensity": 3.1,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "typically",
+      "type": "favored",
+      "forms": [
+        "typically"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 41.7,
+      "intensity": 3.1,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "usually",
+          "basis": "reviewer",
+          "times_seen": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "blend",
+      "type": "favored",
+      "forms": [
+        "blend",
+        "blended",
+        "blending",
+        "blends"
+      ],
+      "part_of_speech": "verb; noun",
+      "per_million": 8.9,
+      "intensity": 3.0,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "mix",
+          "basis": "observed",
+          "times_seen": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "construct",
+      "type": "favored",
+      "forms": [
+        "construct",
+        "constructed",
+        "constructing",
+        "constructs"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 9.6,
+      "intensity": 2.9,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "building",
+          "basis": "observed",
+          "times_seen": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "essential",
+      "type": "favored",
+      "forms": [
+        "essential"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 40.7,
+      "intensity": 2.9,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "fade",
+      "type": "favored",
+      "forms": [
+        "fade",
+        "faded",
+        "fades",
+        "fading"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 7.2,
+      "intensity": 2.9,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "trait",
+      "type": "favored",
+      "forms": [
+        "trait",
+        "traits"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 4.9,
+      "intensity": 2.9,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "quality",
+          "basis": "observed",
+          "times_seen": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "enforce",
+      "type": "favored",
+      "forms": [
+        "enforce",
+        "enforced",
+        "enforces",
+        "enforcing"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 9.1,
+      "intensity": 2.8,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "foster",
+      "type": "favored",
+      "forms": [
+        "foster",
+        "fostered",
+        "fostering",
+        "fosters"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 21.4,
+      "intensity": 2.8,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "struggle",
+      "type": "favored",
+      "forms": [
+        "struggle",
+        "struggled",
+        "struggles",
+        "struggling"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 41.7,
+      "intensity": 2.8,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "battle",
+          "basis": "observed",
+          "times_seen": 5
+        },
+        {
+          "word": "try",
+          "basis": "observed",
+          "times_seen": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "update",
+      "type": "favored",
+      "forms": [
+        "update",
+        "updated",
+        "updates",
+        "updating"
+      ],
+      "part_of_speech": "noun; verb",
+      "per_million": 49.0,
+      "intensity": 2.8,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "actively",
+      "type": "favored",
+      "forms": [
+        "actively"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 17.0,
+      "intensity": 2.7,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "effectively",
+      "type": "favored",
+      "forms": [
+        "effectively"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 30.9,
+      "intensity": 2.7,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "encounter",
+      "type": "favored",
+      "forms": [
+        "encounter",
+        "encountered",
+        "encountering",
+        "encounters"
+      ],
+      "part_of_speech": "verb; noun",
+      "per_million": 18.2,
+      "intensity": 2.6,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "see",
+          "basis": "observed",
+          "times_seen": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "incorporate",
+      "type": "favored",
+      "forms": [
+        "incorporate",
+        "incorporated",
+        "incorporates",
+        "incorporating"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 7.1,
+      "intensity": 2.6,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "manage",
+      "type": "favored",
+      "forms": [
+        "manage",
+        "managed",
+        "manages",
+        "managing"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 34.7,
+      "intensity": 2.6,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "ongoing",
+      "type": "favored",
+      "forms": [
+        "ongoing"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 20.9,
+      "intensity": 2.6,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "reveal",
+      "type": "favored",
+      "forms": [
+        "reveal",
+        "revealing",
+        "reveals"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 26.9,
+      "intensity": 2.6,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "show",
+          "basis": "observed",
+          "times_seen": 6
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "assert",
+      "type": "favored",
+      "forms": [
+        "assert",
+        "asserted",
+        "asserting",
+        "asserts"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 4.2,
+      "intensity": 2.5,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "claim",
+          "basis": "observed",
+          "times_seen": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "connect",
+      "type": "favored",
+      "forms": [
+        "connect",
+        "connected",
+        "connecting",
+        "connects"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 24.0,
+      "intensity": 2.5,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "extra",
+      "type": "favored",
+      "forms": [
+        "extra"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 95.5,
+      "intensity": 2.5,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "additional",
+          "basis": "observed",
+          "times_seen": 8
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "journey",
+      "type": "favored",
+      "forms": [
+        "journey",
+        "journeys"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 44.7,
+      "intensity": 2.5,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "trip",
+          "basis": "observed",
+          "times_seen": 7
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "crucial",
+      "type": "favored",
+      "forms": [
+        "crucial"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 19.1,
+      "intensity": 2.4,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "important",
+          "basis": "observed",
+          "times_seen": 8
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "reality",
+      "type": "favored",
+      "forms": [
+        "reality",
+        "realities"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 77.6,
+      "intensity": 2.4,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "fact",
+          "basis": "observed",
+          "times_seen": 6
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "traditional",
+      "type": "favored",
+      "forms": [
+        "traditional"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 69.2,
+      "intensity": 2.3,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "explore",
+      "type": "favored",
+      "forms": [
+        "explore",
+        "explored",
+        "explores",
+        "exploring"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 20.4,
+      "intensity": 2.2,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "gather",
+      "type": "favored",
+      "forms": [
+        "gather",
+        "gathered",
+        "gathers"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 17.4,
+      "intensity": 2.2,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "notable",
+      "type": "favored",
+      "forms": [
+        "notable"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 11.7,
+      "intensity": 2.2,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "offer",
+      "type": "favored",
+      "forms": [
+        "offer",
+        "offered",
+        "offering",
+        "offers"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 112.0,
+      "intensity": 2.2,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "have",
+          "basis": "observed",
+          "times_seen": 18
+        },
+        {
+          "word": "be",
+          "basis": "observed",
+          "times_seen": 14
+        },
+        {
+          "word": "give",
+          "basis": "observed",
+          "times_seen": 13
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "recognize",
+      "type": "favored",
+      "forms": [
+        "recognize",
+        "recognized",
+        "recognizes",
+        "recognizing"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 33.1,
+      "intensity": 2.2,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [
+        {
+          "word": "understand",
+          "basis": "observed",
+          "times_seen": 13
+        },
+        {
+          "word": "know",
+          "basis": "observed",
+          "times_seen": 8
+        }
+      ],
+      "note": ""
+    },
+    {
+      "word": "handle",
+      "type": "favored",
+      "forms": [
+        "handle",
+        "handled",
+        "handles"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 61.7,
+      "intensity": 2.1,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "unlike",
+      "type": "favored",
+      "forms": [
+        "unlike"
+      ],
+      "part_of_speech": "preposition",
+      "per_million": 37.2,
+      "intensity": 2.1,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "impressive",
+      "type": "favored",
+      "forms": [
+        "impressive"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 29.5,
+      "intensity": 2.0,
+      "band": "moderate",
+      "scope": "classic",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "beautiful",
+      "type": "heirloom",
+      "forms": [
+        "beautiful"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 166.0,
+      "intensity": 0.12,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "afraid",
+      "type": "heirloom",
+      "forms": [
+        "afraid"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 50.1,
+      "intensity": 0.13,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "stuff",
+      "type": "heirloom",
+      "forms": [
+        "stuff"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 138.0,
+      "intensity": 0.14,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "very",
+      "type": "heirloom",
+      "forms": [
+        "very"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 1000.0,
+      "intensity": 0.16,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "say",
+      "type": "heirloom",
+      "forms": [
+        "say",
+        "said",
+        "saying",
+        "says"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 776.0,
+      "intensity": 0.17,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "sort",
+      "type": "heirloom",
+      "forms": [
+        "sort",
+        "sorts"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 100.0,
+      "intensity": 0.18,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "important",
+      "type": "heirloom",
+      "forms": [
+        "important"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 275.0,
+      "intensity": 0.21,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "problem",
+      "type": "heirloom",
+      "forms": [
+        "problem",
+        "problems"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 251.0,
+      "intensity": 0.25,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "increase",
+      "type": "heirloom",
+      "forms": [
+        "increase",
+        "increased",
+        "increases",
+        "increasing"
+      ],
+      "part_of_speech": "verb; noun",
+      "per_million": 120.0,
+      "intensity": 0.27,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "lot",
+      "type": "heirloom",
+      "forms": [
+        "lot",
+        "lots"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 407.0,
+      "intensity": 0.3,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "perhaps",
+      "type": "heirloom",
+      "forms": [
+        "perhaps"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 123.0,
+      "intensity": 0.34,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "think",
+      "type": "heirloom",
+      "forms": [
+        "think",
+        "thinks"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 1200.0,
+      "intensity": 0.34,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "fact",
+      "type": "heirloom",
+      "forms": [
+        "fact",
+        "facts"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 257.0,
+      "intensity": 0.35,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "good",
+      "type": "heirloom",
+      "forms": [
+        "good"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 1320.0,
+      "intensity": 0.37,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "score",
+      "type": "heirloom",
+      "forms": [
+        "score",
+        "scored",
+        "scoring"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 67.6,
+      "intensity": 0.37,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "successful",
+      "type": "heirloom",
+      "forms": [
+        "successful"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 87.1,
+      "intensity": 0.38,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "able",
+      "type": "heirloom",
+      "forms": [
+        "able"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 269.0,
+      "intensity": 0.42,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "guy",
+      "type": "heirloom",
+      "forms": [
+        "guy",
+        "guys"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 251.0,
+      "intensity": 0.42,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "huge",
+      "type": "heirloom",
+      "forms": [
+        "huge"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 115.0,
+      "intensity": 0.42,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "there",
+      "type": "heirloom",
+      "forms": [
+        "there"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 2040.0,
+      "intensity": 0.42,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "course",
+      "type": "heirloom",
+      "forms": [
+        "course",
+        "courses"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 275.0,
+      "intensity": 0.43,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "nice",
+      "type": "heirloom",
+      "forms": [
+        "nice"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 234.0,
+      "intensity": 0.43,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "number",
+      "type": "heirloom",
+      "forms": [
+        "number",
+        "numbers"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 417.0,
+      "intensity": 0.43,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "particular",
+      "type": "heirloom",
+      "forms": [
+        "particular"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 100.0,
+      "intensity": 0.43,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "tell",
+      "type": "heirloom",
+      "forms": [
+        "tell",
+        "told"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 339.0,
+      "intensity": 0.43,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "money",
+      "type": "heirloom",
+      "forms": [
+        "money"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 437.0,
+      "intensity": 0.47,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "yes",
+      "type": "heirloom",
+      "forms": [
+        "yes"
+      ],
+      "part_of_speech": "interjection",
+      "per_million": 316.0,
+      "intensity": 0.47,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "subject",
+      "type": "heirloom",
+      "forms": [
+        "subject",
+        "subjects"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 91.2,
+      "intensity": 0.48,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "case",
+      "type": "heirloom",
+      "forms": [
+        "case",
+        "cases"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 355.0,
+      "intensity": 0.49,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "special",
+      "type": "heirloom",
+      "forms": [
+        "special"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 219.0,
+      "intensity": 0.49,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "big",
+      "type": "heirloom",
+      "forms": [
+        "big"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 468.0,
+      "intensity": 0.5,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "die",
+      "type": "heirloom",
+      "forms": [
+        "die",
+        "dies",
+        "dying"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 117.0,
+      "intensity": 0.5,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "order",
+      "type": "heirloom",
+      "forms": [
+        "order",
+        "orders"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 309.0,
+      "intensity": 0.5,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "pretty",
+      "type": "heirloom",
+      "forms": [
+        "pretty"
+      ],
+      "part_of_speech": "adverb",
+      "per_million": 240.0,
+      "intensity": 0.5,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "kill",
+      "type": "heirloom",
+      "forms": [
+        "kill",
+        "killing"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 123.0,
+      "intensity": 0.51,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "bad",
+      "type": "heirloom",
+      "forms": [
+        "bad"
+      ],
+      "part_of_speech": "adjective",
+      "per_million": 339.0,
+      "intensity": 0.52,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "get",
+      "type": "heirloom",
+      "forms": [
+        "get",
+        "getting",
+        "got",
+        "gotten"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 1910.0,
+      "intensity": 0.53,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "presence",
+      "type": "heirloom",
+      "forms": [
+        "presence"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 53.7,
+      "intensity": 0.53,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "girl",
+      "type": "heirloom",
+      "forms": [
+        "girl",
+        "girls"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 240.0,
+      "intensity": 0.55,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "person",
+      "type": "heirloom",
+      "forms": [
+        "person"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 355.0,
+      "intensity": 0.58,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "all",
+      "type": "heirloom",
+      "forms": [
+        "all"
+      ],
+      "part_of_speech": "determiner",
+      "per_million": 3310.0,
+      "intensity": 0.59,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "base",
+      "type": "heirloom",
+      "forms": [
+        "base",
+        "based"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 112.0,
+      "intensity": 0.59,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "read",
+      "type": "heirloom",
+      "forms": [
+        "read",
+        "reading"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 347.0,
+      "intensity": 0.61,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "buy",
+      "type": "heirloom",
+      "forms": [
+        "buy",
+        "bought"
+      ],
+      "part_of_speech": "verb",
+      "per_million": 209.0,
+      "intensity": 0.62,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    },
+    {
+      "word": "interest",
+      "type": "heirloom",
+      "forms": [
+        "interest",
+        "interests"
+      ],
+      "part_of_speech": "noun",
+      "per_million": 148.0,
+      "intensity": 0.68,
+      "band": "",
+      "scope": "",
+      "alternatives": [],
+      "note": ""
+    }
+  ]
+}

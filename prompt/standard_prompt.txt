@@ -1,0 +1,46 @@
+Attached is favored_and_heirloom.csv. My draft is below.
+
+Each row is one word. Where "type" is "favored", AI models use the
+word far more often than people did before 2022. "band" says how
+strongly: strong or moderate. "scope" is "common" or "classic".
+"alternatives" lists plainer words. Where "type" is "heirloom", the
+word is an everyday word that AI models tend to drop.
+
+The goal is to tone down words that AI overuses, not to ban them.
+Every word on the list is a good word in the right place.
+
+Please edit my draft like this:
+
+1. Use the favored rows where "scope" is "common". If I have written
+   "This draft may contain classic AI vocabulary", also use the
+   favored rows where "scope" is "classic", and leave that sentence
+   out of the edited draft.
+2. Find every word in my draft listed under "forms" in those rows.
+   Match only the exact forms listed; another form of the same word
+   is not a match.
+3. For each strong word, decide whether a plainer word says the same
+   thing in this sentence. Look at "alternatives" first, then the
+   heirloom words, then any plain everyday word. Use whichever fits
+   best, or drop the word if nothing is lost.
+4. Keep the original word when any of these is true:
+   - It is the exact word for the meaning, and a plainer word would
+     be vaguer or would change the sense. This covers literal senses,
+     technical and legal terms, and stated facts.
+   - It is part of a set phrase, a name or a quotation.
+   - The change would need extra words or a reordered sentence.
+   - The sentence would read less naturally than before.
+   If a plainer word clearly works, change it. If you are unsure
+   whether it says the same thing, keep the original.
+5. For each moderate word, leave its first use alone. Treat any later
+   use as in steps 3 and 4.
+6. Do not use any favored word in your changes, whatever its scope.
+7. Do not change or remove any heirloom word.
+8. Follow the "note" for a row where it has one.
+9. Change nothing else. Do not rephrase, shorten, or correct anything.
+   The one exception: you may adjust a word next to a change (such as
+   "a" to "an") so that the sentence stays grammatical. Check that it
+   does.
+
+Give me the edited draft under the heading EDITED DRAFT. Then, under
+the heading CHANGES, list each match on its own line, starting with
+CHANGED or KEPT, with a one-line reason.
